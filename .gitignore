@@ -1,0 +1,13 @@
+# Secrets and personal settings: never commit these
+.env
+.env.*
+!.env.example
+
+# Saved containers and backups you make while auditing a real site
+summary.json
+container-backup.json
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

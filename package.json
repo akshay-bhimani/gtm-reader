@@ -1,0 +1,40 @@
+{
+  "name": "gtm-reader",
+  "version": "1.0.0",
+  "description": "Shows what is inside any published Google Tag Manager container, without a login to that account.",
+  "type": "module",
+  "bin": {
+    "gtm-reader": "bin/gtm-reader.mjs"
+  },
+  "exports": "./src/index.mjs",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "google-tag-manager",
+    "gtm",
+    "ga4",
+    "analytics",
+    "seo",
+    "audit"
+  ],
+  "license": "MIT",
+  "author": "Akshay Bhimani (https://github.com/akshay-bhimani)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshay-bhimani/gtm-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/akshay-bhimani/gtm-reader/issues"
+  },
+  "homepage": "https://github.com/akshay-bhimani/gtm-reader#readme"
+}
